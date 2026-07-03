@@ -1,3 +1,5 @@
+.clusterfuzzlite/build.sh text eol=lf
+*.sh text eol=lf
 legacy-js/** linguist-vendored
 legacy-js/** linguist-generated=false
 *.cpp linguist-language=C++
