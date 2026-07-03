@@ -52,7 +52,7 @@ cmake --build "$BUILD" --parallel "$(nproc)"
 
 mkdir -p "${OUT:?OUT must be set by ClusterFuzzLite}"
 
-find "$BUILD" -type f -perm -111 -name "fuzz_*" -exec cp {} "$OUT/" \;
+find "$BUILD" -type f -perm -111 -name "fuzz_*" ! -name "*.o" -exec cp {} "$OUT/" \;
 
 echo "Copied fuzz targets to $OUT:"
 ls -lah "$OUT"
