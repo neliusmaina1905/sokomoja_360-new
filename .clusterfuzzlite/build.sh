@@ -5,7 +5,7 @@ set -x
 ROOT="${SRC:-$(cd "$(dirname "$0")/.." && pwd)}"
 BUILD="$ROOT/build-cfl"
 
-echo "SOKOMOJA_BUILD_FINGERPRINT=forced-msan-validation"
+echo "SOKOMOJA_BUILD_FINGERPRINT=forced-msan-validation-ldflags-safe"
 echo "SRC=$ROOT"
 echo "OUT=${OUT:-unset}"
 
@@ -31,12 +31,15 @@ strip_conflicting_sanitizers() {
 
 BASE_CFLAGS="$(strip_conflicting_sanitizers "${CFLAGS:-}")"
 BASE_CXXFLAGS="$(strip_conflicting_sanitizers "${CXXFLAGS:-}")"
+BASE_LDFLAGS="$(strip_conflicting_sanitizers "${LDFLAGS:-}")"
 
 export CFLAGS="$BASE_CFLAGS -fsanitize=memory -fsanitize-memory-track-origins=2 -fno-omit-frame-pointer -O1 -g"
 export CXXFLAGS="$BASE_CXXFLAGS -fsanitize=memory -fsanitize-memory-track-origins=2 -fno-omit-frame-pointer -O1 -g"
+export LDFLAGS="$BASE_LDFLAGS -fsanitize=memory -fsanitize-memory-track-origins=2"
 
 echo "FORCED_CFLAGS=$CFLAGS"
 echo "FORCED_CXXFLAGS=$CXXFLAGS"
+echo "FORCED_LDFLAGS=$LDFLAGS"
 
 cmake -S "$ROOT" -B "$BUILD" "${GENERATOR_ARGS[@]}" \
   -DCMAKE_C_COMPILER="${CC:-clang}" \
@@ -60,7 +63,12 @@ find "$OUT" -maxdepth 1 -type f -perm -111 -name "fuzz_*" -printf "%f\n" | sort
 TARGET_COUNT="$(find "$OUT" -maxdepth 1 -type f -perm -111 -name "fuzz_*" | wc -l)"
 echo "SOKOMOJA_FUZZ_TARGET_COUNT=$TARGET_COUNT"
 
-if [ "$TARGET_COUNT" -lt 8 ]; then
-  echo "ERROR: expected at least 8 fuzz targets, got $TARGET_COUNT" >&2
+if [ "$TARGET_COUNT" -ne 9 ]; then
+  echo "ERROR: expected exactly 9 fuzz targets, got $TARGET_COUNT" >&2
+  exit 1
+fi
+
+if [ ! -x "$OUT/fuzz_verification_metadata" ]; then
+  echo "ERROR: fuzz_verification_metadata is missing from ClusterFuzzLite output" >&2
   exit 1
 fi
