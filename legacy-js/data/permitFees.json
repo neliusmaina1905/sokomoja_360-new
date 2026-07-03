@@ -1,0 +1,237 @@
+{
+  "Mombasa": {
+    "Trading": 2500,
+    "Construction": 5500,
+    "Food Stall": 1800
+  },
+  "Kwale": {
+    "Trading": 2200,
+    "Construction": 5200,
+    "Food Stall": 1600
+  },
+  "Kilifi": {
+    "Trading": 2100,
+    "Construction": 5000,
+    "Food Stall": 1550
+  },
+  "Tana River": {
+    "Trading": 2000,
+    "Construction": 4800,
+    "Food Stall": 1500
+  },
+  "Lamu": {
+    "Trading": 2300,
+    "Construction": 5300,
+    "Food Stall": 1650
+  },
+  "Taita Taveta": {
+    "Trading": 2400,
+    "Construction": 5400,
+    "Food Stall": 1700
+  },
+  "Garissa": {
+    "Trading": 1900,
+    "Construction": 4700,
+    "Food Stall": 1450
+  },
+  "Wajir": {
+    "Trading": 1800,
+    "Construction": 4600,
+    "Food Stall": 1400
+  },
+  "Mandera": {
+    "Trading": 1750,
+    "Construction": 4500,
+    "Food Stall": 1350
+  },
+  "Marsabit": {
+    "Trading": 1850,
+    "Construction": 4750,
+    "Food Stall": 1425
+  },
+  "Isiolo": {
+    "Trading": 1950,
+    "Construction": 4850,
+    "Food Stall": 1475
+  },
+  "Meru": {
+    "Trading": 2050,
+    "Construction": 4950,
+    "Food Stall": 1525
+  },
+  "Tharaka-Nithi": {
+    "Trading": 2000,
+    "Construction": 4900,
+    "Food Stall": 1500
+  },
+  "Embu": {
+    "Trading": 2100,
+    "Construction": 5000,
+    "Food Stall": 1550
+  },
+  "Kitui": {
+    "Trading": 2150,
+    "Construction": 5050,
+    "Food Stall": 1575
+  },
+  "Machakos": {
+    "Trading": 2200,
+    "Construction": 5100,
+    "Food Stall": 1600
+  },
+  "Makueni": {
+    "Trading": 2250,
+    "Construction": 5150,
+    "Food Stall": 1625
+  },
+  "Nyandarua": {
+    "Trading": 1900,
+    "Construction": 4800,
+    "Food Stall": 1450
+  },
+  "Nyeri": {
+    "Trading": 1950,
+    "Construction": 4850,
+    "Food Stall": 1475
+  },
+  "Kirinyaga": {
+    "Trading": 2000,
+    "Construction": 4900,
+    "Food Stall": 1500
+  },
+  "Murang'a": {
+    "Trading": 2050,
+    "Construction": 4950,
+    "Food Stall": 1525
+  },
+  "Kiambu": {
+    "Trading": 2300,
+    "Construction": 5300,
+    "Food Stall": 1650
+  },
+  "Turkana": {
+    "Trading": 1800,
+    "Construction": 4700,
+    "Food Stall": 1425
+  },
+  "West Pokot": {
+    "Trading": 1850,
+    "Construction": 4750,
+    "Food Stall": 1450
+  },
+  "Samburu": {
+    "Trading": 1750,
+    "Construction": 4650,
+    "Food Stall": 1400
+  },
+  "Trans Nzoia": {
+    "Trading": 1950,
+    "Construction": 4850,
+    "Food Stall": 1475
+  },
+  "Uasin Gishu": {
+    "Trading": 2000,
+    "Construction": 4900,
+    "Food Stall": 1500
+  },
+  "Elgeyo Marakwet": {
+    "Trading": 1900,
+    "Construction": 4800,
+    "Food Stall": 1450
+  },
+  "Nandi": {
+    "Trading": 2000,
+    "Construction": 4900,
+    "Food Stall": 1500
+  },
+  "Baringo": {
+    "Trading": 2000,
+    "Construction": 5000,
+    "Food Stall": 1500
+  },
+  "Laikipia": {
+    "Trading": 2050,
+    "Construction": 5050,
+    "Food Stall": 1525
+  },
+  "Nakuru": {
+    "Trading": 2100,
+    "Construction": 5100,
+    "Food Stall": 1550
+  },
+  "Narok": {
+    "Trading": 1800,
+    "Construction": 4800,
+    "Food Stall": 1300
+  },
+  "Kajiado": {
+    "Trading": 1950,
+    "Construction": 4950,
+    "Food Stall": 1475
+  },
+  "Kericho": {
+    "Trading": 2000,
+    "Construction": 5000,
+    "Food Stall": 1500
+  },
+  "Bomet": {
+    "Trading": 1950,
+    "Construction": 4950,
+    "Food Stall": 1475
+  },
+  "Kakamega": {
+    "Trading": 2050,
+    "Construction": 5050,
+    "Food Stall": 1525
+  },
+  "Vihiga": {
+    "Trading": 1800,
+    "Construction": 4800,
+    "Food Stall": 1400
+  },
+  "Bungoma": {
+    "Trading": 1900,
+    "Construction": 4900,
+    "Food Stall": 1450
+  },
+  "Busia": {
+    "Trading": 1850,
+    "Construction": 4850,
+    "Food Stall": 1425
+  },
+  "Siaya": {
+    "Trading": 1750,
+    "Construction": 4750,
+    "Food Stall": 1400
+  },
+  "Kisumu": {
+    "Trading": 1800,
+    "Construction": 4800,
+    "Food Stall": 1425
+  },
+  "Homa Bay": {
+    "Trading": 1750,
+    "Construction": 4750,
+    "Food Stall": 1400
+  },
+  "Migori": {
+    "Trading": 1800,
+    "Construction": 4800,
+    "Food Stall": 1425
+  },
+  "Kisii": {
+    "Trading": 1750,
+    "Construction": 4750,
+    "Food Stall": 1400
+  },
+  "Nyamira": {
+    "Trading": 1800,
+    "Construction": 4800,
+    "Food Stall": 1425
+  },
+  "Nairobi City": {
+    "Trading": 2500,
+    "Construction": 5500,
+    "Food Stall": 1800
+  }
+}

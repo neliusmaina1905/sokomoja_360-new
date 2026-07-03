@@ -1,0 +1,57 @@
+# C++ builds
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+Testing/
+
+# Sanitizer / fuzz outputs
+sanitizer-results/
+asan-crashes/
+msan-crashes/
+crash-*
+leak-*
+timeout-*
+oom-*
+*.log
+
+# PoCs and patches should be submitted separately, not in baseline repo
+pocs/
+patches/
+submission_package/
+
+# JavaScript / legacy build artifacts
+node_modules/
+legacy-js/node_modules/
+.next/
+legacy-js/.next/
+dist/
+legacy-js/dist/
+out/
+legacy-js/out/
+coverage/
+legacy-js/coverage/
+
+# Uploaded/generated media
+public/uploads/
+legacy-js/public/uploads/
+uploads/
+tmp/
+temp/
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

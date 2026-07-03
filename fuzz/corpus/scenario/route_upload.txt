@@ -1,0 +1,1 @@
+POST /api/listings/upload filename=photo.jpg&mimeType=image/jpeg&sizeBytes=2048&checksum=abcdef0123456789

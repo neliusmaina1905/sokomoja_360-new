@@ -1,0 +1,5 @@
+[
+  {"id":"report-1","listingId":"listing-goats-002","sellerId":"seller-maringat-2","reporterId":"buyer-1","reason":"wrong_category","severity":2,"status":"open","details":"Listed as goats but description mentions mixed livestock."},
+  {"id":"report-2","listingId":"listing-maize-001","sellerId":"seller-baringo-1","reporterId":"buyer-2","reason":"duplicate","severity":1,"status":"resolved","details":"Duplicate listing merged by admin."},
+  {"id":"report-3","listingId":"listing-maize-001","sellerId":"seller-baringo-1","reporterId":"buyer-3","reason":"fraud","severity":5,"status":"reviewing","details":"Buyer requested verification before payment."}
+]

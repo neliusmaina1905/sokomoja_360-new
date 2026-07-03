@@ -1,0 +1,3 @@
+[
+  {"id":"thread-1","buyerId":"buyer-1","sellerId":"seller-baringo-1","listingId":"listing-maize-001","messages":[{"id":"msg-1","from":"buyer-1","to":"seller-baringo-1","body":"Is the maize still available?","createdAt":"2026-07-01T08:00:00Z"},{"id":"msg-2","from":"seller-baringo-1","to":"buyer-1","body":"Yes, 45 bags are available.","createdAt":"2026-07-01T08:05:00Z"}]}
+]

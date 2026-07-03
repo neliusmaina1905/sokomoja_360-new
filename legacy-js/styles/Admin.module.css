@@ -1,0 +1,81 @@
+/* styles/Admin.module.css */
+
+/* 2) Local classes for layout and styling */
+.adminShell {
+  display: flex;
+  height: 100vh;
+  background-color: var(--admin-bg);
+  color: var(--admin-panel-text);
+}
+
+.sidebar {
+  width: 240px;
+  background-color: var(--admin-bg);
+  padding: 1rem;
+}
+
+.sidebar :global(.brand) {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: var(--admin-accent) !important;
+}
+
+.mainArea {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--admin-panel-bg);
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 60px;
+  padding: 0 1rem;
+  background-color: var(--admin-panel-bg);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.content {
+  flex-grow: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.metricCard {
+  background-color: var(--admin-card-bg) !important;
+  color: var(--admin-card-text) !important;
+  border: none !important;
+}
+
+.metricCard :global(.card-body) {
+  display: flex;
+  align-items: center;
+}
+
+.metricCard :global(.iconWrapper) {
+  font-size: 2rem;
+  margin-right: 1rem;
+  color: var(--admin-accent);
+}
+
+.darkTable :global(.table) {
+  background-color: var(--admin-panel-bg);
+  color: var(--admin-panel-text);
+}
+
+.darkTable :global(.table thead th) {
+  border-bottom-color: rgba(255,255,255,0.2);
+}
+
+.darkTable :global(.table tbody tr) {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}

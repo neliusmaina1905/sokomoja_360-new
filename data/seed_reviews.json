@@ -1,0 +1,4 @@
+[
+  {"id":"review-1","listingId":"listing-maize-001","sellerId":"seller-baringo-1","buyerId":"buyer-1","rating":5,"comment":"Clean produce and clear pickup details."},
+  {"id":"review-2","listingId":"listing-beans-003","sellerId":"seller-nakuru-3","buyerId":"buyer-4","rating":4,"comment":"Good quality but delayed confirmation."}
+]

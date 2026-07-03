@@ -1,0 +1,1 @@
+documentType=national_id&front=front.jpg&back=back.jpg&frontMime=image/jpeg&backMime=image/jpeg&frontSize=1000&backSize=1000

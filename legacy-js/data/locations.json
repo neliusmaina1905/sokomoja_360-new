@@ -1,0 +1,2037 @@
+{
+  "Mombasa": {
+    "Changamwe": [
+      "Port Reitz",
+      "Kipevu",
+      "Airport",
+      "Chaani",
+      "Miritini"
+    ],
+    "Jomvu": [
+      "Jomvu Kuu",
+      "Mikindani",
+      "Miritini (shared)"
+    ],
+    "Kisauni": [
+      "Mjambere",
+      "Junda",
+      "Bamburi",
+      "Mwakirunge",
+      "Mtopanga",
+      "Magogoni",
+      "Shanzu"
+    ],
+    "Nyali": [
+      "Frere Town",
+      "Ziwa la Ng'ombe",
+      "Mkomani",
+      "Kongowea",
+      "Kadzandani"
+    ],
+    "Likoni": [
+      "Timbwani",
+      "Bofu",
+      "Mtongwe",
+      "Likoni",
+      "Shika Adabu"
+    ],
+    "Mvita": [
+      "Mji wa Kale",
+      "Shauri Moyo",
+      "Tononoka",
+      "Ganjoni",
+      "Majengo"
+    ]
+  },
+  "Kwale": {
+    "Matuga": [
+      "Tsimba Golini",
+      "Waa",
+      "Tiwi",
+      "Kubo South",
+      "Mwachanda"
+    ],
+    "Kinango": [
+      "Ndavaya",
+      "Puma",
+      "Kinango",
+      "Mackinnon Road",
+      "Chengoni/Samburu"
+    ],
+    "Msambweni": [
+      "Gombato Bongwe",
+      "Ukunda",
+      "Kinondo",
+      "Ramisi"
+    ],
+    "Lunga Lunga": [
+      "Vanga",
+      "Pongwe/Kikoneni",
+      "Dzombo",
+      "Mwereni"
+    ]
+  },
+  "Kilifi": {
+    "Kilifi North": [
+      "Tezo",
+      "Sokoni",
+      "Kibarani",
+      "Dabaso",
+      "Matsangoni",
+      "Watamu",
+      "Mnarani"
+    ],
+    "Kilifi South": [
+      "Junju",
+      "Mwarakaya",
+      "Shimo la Tewa",
+      "Mtepeni",
+      "Chasimba"
+    ],
+    "Kaloleni": [
+      "Kayafungo",
+      "Mariakani",
+      "Kaloleni",
+      "Mwanamwinga"
+    ],
+    "Rabai": [
+      "Rabai/Kisurutini",
+      "Ruruma",
+      "Kambe/Ribe",
+      "Mwawesa"
+    ],
+    "Ganze": [
+      "Ganze",
+      "Sokoke",
+      "Bamba",
+      "Jaribuni"
+    ],
+    "Malindi": [
+      "Jilore",
+      "Kakuyuni",
+      "Ganda",
+      "Malindi Town",
+      "Shella"
+    ],
+    "Magarini": [
+      "Gongoni",
+      "Adu",
+      "Marafa",
+      "Magarini",
+      "Sabaki"
+    ]
+  },
+  "Tana River": {
+    "Garsen": [
+      "Garsen West",
+      "Garsen Central",
+      "Garsen East",
+      "Kipini West",
+      "Kipini East"
+    ],
+    "Galole": [
+      "Kinakomba",
+      "Mikinduni",
+      "Chewani",
+      "Wayu"
+    ],
+    "Bura": [
+      "Chewele",
+      "Hirimani",
+      "Bangale",
+      "Madogo",
+      "Sala"
+    ]
+  },
+  "Lamu": {
+    "Lamu East": [
+      "Faza",
+      "Kiunga",
+      "Basuba"
+    ],
+    "Lamu West": [
+      "Shella",
+      "Mkomani",
+      "Hindi",
+      "Mkunumbi",
+      "Hongwe",
+      "Witu",
+      "Bahari"
+    ]
+  },
+  "Taita Taveta": {
+    "Taveta": [
+      "Chala",
+      "Mahoo",
+      "Bomani",
+      "Mboghoni",
+      "Mata"
+    ],
+    "Wundanyi": [
+      "Werugha",
+      "Wundanyi/Mbale",
+      "Mwanda/Mgange",
+      "Werugha"
+    ],
+    "Mwatate": [
+      "Ronge",
+      "Mwatate",
+      "Bura",
+      "Chawia"
+    ],
+    "Voi": [
+      "Mbololo",
+      "Sagalla",
+      "Marungu",
+      "Kaloleni"
+    ]
+  },
+  "Garissa": {
+    "Garissa Township": [
+      "Waberi",
+      "Galbet",
+      "Township",
+      "Iftin"
+    ],
+    "Balambala": [
+      "Balambala",
+      "Danyere",
+      "Jarajara",
+      "Saka",
+      "Sankuri"
+    ],
+    "Lagdera": [
+      "Modogashe",
+      "Benane",
+      "Goreale",
+      "Maalimin",
+      "Sabena",
+      "Baraki"
+    ],
+    "Dadaab": [
+      "Dertu",
+      "Dadaab",
+      "Labasigale",
+      "Damajale",
+      "Liboi",
+      "Abakaile"
+    ],
+    "Fafi": [
+      "Bura",
+      "Dekaharia",
+      "Jarajila",
+      "Nanighi",
+      "Fafi"
+    ],
+    "Ijara": [
+      "Hulugho",
+      "Sangailu",
+      "Ijara"
+    ]
+  },
+  "Wajir": {
+    "Wajir North": [
+      "Gurar",
+      "Bute",
+      "Korondille",
+      "Malkagufu",
+      "Batalu",
+      "Danaba"
+    ],
+    "Wajir East": [
+      "Wagberi",
+      "Township",
+      "Barwago",
+      "Khorof Harar"
+    ],
+    "Tarbaj": [
+      "Elben",
+      "Sarman",
+      "Tarbaj",
+      "Wargadud"
+    ],
+    "Wajir West": [
+      "Arbajahan",
+      "Hadado/Athibohol",
+      "Ademasajide",
+      "Ganyure/Wagalla"
+    ],
+    "Eldas": [
+      "Elnur/Tula Tula",
+      "Della",
+      "Lakoley South/Basir",
+      "Eldas"
+    ],
+    "Wajir South": [
+      "Benane",
+      "Burder",
+      "Dadaja Bulla",
+      "Habaswein",
+      "Lagboghol South",
+      "Ibrahim Ure",
+      "Diif"
+    ]
+  },
+  "Mandera": {
+    "Mandera West": [
+      "Takaba South",
+      "Takaba",
+      "Lagsure",
+      "Dandu",
+      "Gither"
+    ],
+    "Banissa": [
+      "Banissa",
+      "Dandu",
+      "Guba",
+      "Malkamari",
+      "Derkale"
+    ],
+    "Mandera North": [
+      "Ashabito",
+      "Guticha",
+      "Rhamu",
+      "Rhamu-Dimtu",
+      "Morothile"
+    ],
+    "Mandera South": [
+      "Wargadud",
+      "Elwak South",
+      "Elwak North",
+      "Shimbir Fatuma",
+      "Warankara"
+    ],
+    "Mandera East": [
+      "Township",
+      "Neboi",
+      "Khalalio",
+      "Arabia",
+      "Libehia"
+    ],
+    "Lafey": [
+      "Fino",
+      "Lafey",
+      "Waranqara",
+      "Alungu",
+      "Gari"
+    ]
+  },
+  "Marsabit": {
+    "Moyale": [
+      "Butiye",
+      "Sololo",
+      "Heillu Manyatta",
+      "Uran",
+      "Obbu"
+    ],
+    "North Horr": [
+      "Dukana",
+      "Maikona",
+      "Turbi",
+      "Illeret"
+    ],
+    "Saku": [
+      "Sagante/Jaldesa",
+      "Karare",
+      "Marsabit Central"
+    ],
+    "Laisamis": [
+      "Korr/Ngurunit",
+      "Logologo",
+      "Laisamis",
+      "Kargi/South Horr"
+    ]
+  },
+  "Isiolo": {
+    "Isiolo North": [
+      "Wabera",
+      "Bulla Pesa",
+      "Chari",
+      "Cherab",
+      "Ngare Mara",
+      "Burat"
+    ],
+    "Isiolo South": [
+      "Oldonyiro",
+      "Garbatulla",
+      "Kinna"
+    ]
+  },
+  "Meru": {
+    "Igembe South": [
+      "Maua",
+      "Athiru Gaiti",
+      "Akachiu",
+      "Kanuni"
+    ],
+    "Igembe Central": [
+      "Akira Ngondu",
+      "Njia",
+      "Kangeta",
+      "Kiengu"
+    ],
+    "Igembe North": [
+      "Antubetwe Kiongo",
+      "Ntunene",
+      "Antuambui",
+      "Naathu",
+      "Amwathi"
+    ],
+    "Tigania West": [
+      "Athwana",
+      "Akithi",
+      "Kianjai",
+      "Nkomo",
+      "Mbeu"
+    ],
+    "Tigania East": [
+      "Thangatha",
+      "Mikinduri",
+      "Kiguchwa",
+      "Muthara",
+      "Karama"
+    ],
+    "North Imenti": [
+      "Municipality",
+      "Ntima East",
+      "Ntima West",
+      "Nyaki West",
+      "Nyaki East"
+    ],
+    "Buuri": [
+      "Timau",
+      "Kisima",
+      "Kiirua/Naari",
+      "Ruiri/Rwarera",
+      "Kibirichia"
+    ],
+    "Central Imenti": [
+      "Abothuguchi Central",
+      "Abothuguchi West",
+      "Kiagu"
+    ],
+    "South Imenti": [
+      "Mitunguu",
+      "Igoji East",
+      "Igoji West",
+      "Abogeta East",
+      "Abogeta West",
+      "Nkuene"
+    ]
+  },
+  "Tharaka-Nithi": {
+    "Maara": [
+      "Mitheru",
+      "Muthambi",
+      "Mwimbi"
+    ],
+    "Chuka/Igambang’ombe": [
+      "Magumoni",
+      "Mugwe",
+      "Karingani",
+      "Igambang’ombe"
+    ],
+    "Tharaka": [
+      "Gatunga",
+      "Mukothima",
+      "Nkondi",
+      "Chiakariga",
+      "Marimanti"
+    ]
+  },
+  "Embu": {
+    "Manyatta": [
+      "Ruguru/Ngandori",
+      "Kithimu",
+      "Central Ward",
+      "Kamiu",
+      "Gaturi South"
+    ],
+    "Runyenjes": [
+      "Gaturi North",
+      "Kirimari",
+      "Nginda",
+      "Kyeni North",
+      "Kyeni South"
+    ],
+    "Mbeere South": [
+      "Mwea",
+      "Makima",
+      "Mbeti South",
+      "Mavuria"
+    ],
+    "Mbeere North": [
+      "Evurore",
+      "Nthawa",
+      "Muminji"
+    ]
+  },
+  "Kitui": {
+    "Mwingi North": [
+      "Ngomeni",
+      "Kyuso",
+      "Mumoni",
+      "Tseikuru"
+    ],
+    "Mwingi West": [
+      "Kyome/Thaana",
+      "Nguutani",
+      "Migwani"
+    ],
+    "Mwingi Central": [
+      "Waita",
+      "Kivou",
+      "Nguni",
+      "Mui",
+      "Kivou"
+    ],
+    "Kitui West": [
+      "Mutonguni",
+      "Kauwi",
+      "Matinyani",
+      "Kwa Mutonga/Kithumula"
+    ],
+    "Kitui Rural": [
+      "Kisasi",
+      "Mbitini",
+      "Yatta/Kwa Vonza",
+      "Kanyangi"
+    ],
+    "Kitui Central": [
+      "Miambani",
+      "Township",
+      "Kyangwithya West",
+      "Kyangwithya East",
+      "Mulango",
+      "Matinyani"
+    ],
+    "Kitui East": [
+      "Zombe/Mwitika",
+      "Nzambani",
+      "Voo/Kyamatu",
+      "Endau/Malalani",
+      "Mutito/Kaliku"
+    ],
+    "Kitui South": [
+      "Ikutha",
+      "Kanziko",
+      "Athi",
+      "Mutomo",
+      "Mutha",
+      "Ikanga/Kyatune"
+    ]
+  },
+  "Machakos": {
+    "Masinga": [
+      "Kivaa",
+      "Masinga Central",
+      "Ekalakala",
+      "Muthesya",
+      "Ndithini"
+    ],
+    "Yatta": [
+      "Ndalani",
+      "Matuu",
+      "Kithimani",
+      "Ikombe",
+      "Katangi"
+    ],
+    "Kangundo": [
+      "Kangundo North",
+      "Kangundo Central",
+      "Kangundo East",
+      "Kangundo West"
+    ],
+    "Matungulu": [
+      "Tala",
+      "Matungulu North",
+      "Matungulu East",
+      "Matungulu West",
+      "Kyeleni"
+    ],
+    "Kathiani": [
+      "Mitaboni",
+      "Kathiani Central",
+      "Upper Kaewa/Iveti",
+      "Lower Kaewa/Kaani"
+    ],
+    "Mavoko": [
+      "Athi River",
+      "Kinanie",
+      "Muthwani"
+    ],
+    "Machakos Town": [
+      "Kalama",
+      "Mua",
+      "Mumbuni North",
+      "Muvuti/Kiima-Kimwe",
+      "Kola"
+    ],
+    "Mwala": [
+      "Mbiuni",
+      "Makutano/Mwala",
+      "Masii",
+      "Muthetheni",
+      "Wamunyu",
+      "Kibauni"
+    ]
+  },
+  "Makueni": {
+    "Mbooni": [
+      "Tulimani",
+      "Mbooni",
+      "Kithungo/Kitundu",
+      "Kiteta/Kisau",
+      "Waia/Kako",
+      "Kalawa"
+    ],
+    "Kilome": [
+      "Kasikeu",
+      "Mukaa",
+      "Kiima Kiu/Kalanzoni"
+    ],
+    "Kaiti": [
+      "Ukia",
+      "Kee",
+      "Kilungu",
+      "Ilima"
+    ],
+    "Makueni": [
+      "Wote/Nziu",
+      "Muvau/Kikumini",
+      "Mavindini",
+      "Kitise/Kithuki",
+      "Kathonzweni"
+    ],
+    "Kibwezi West": [
+      "Makindu",
+      "Nguumo",
+      "Kikumbulyu North",
+      "Kikumbulyu South",
+      "Nguu/Masumba"
+    ],
+    "Kibwezi East": [
+      "Masongaleni",
+      "Mtito Andei",
+      "Thange",
+      "Ivingoni/Nzambani"
+    ]
+  },
+  "Nyandarua": {
+    "Kinangop": [
+      "Engineer",
+      "Gathara",
+      "North Kinangop",
+      "Murungaru",
+      "Njabini/Kiburu",
+      "Nyakio",
+      "Githabai",
+      "Magumu"
+    ],
+    "Kipipiri": [
+      "Kipipiri",
+      "Geta",
+      "Githioro",
+      "Wanjohi"
+    ],
+    "Ol Kalou": [
+      "Gichungo",
+      "Karau",
+      "Mirangine",
+      "Kaimbaga",
+      "Rurii"
+    ],
+    "Ol Jorok": [
+      "Gathanji",
+      "Gatimu",
+      "Weru",
+      "Charagita"
+    ],
+    "Ndaragwa": [
+      "Leshau Pondo",
+      "Kiriita",
+      "Central",
+      "Shamata"
+    ]
+  },
+  "Nyeri": {
+    "Tetu": [
+      "Dedan Kimathi",
+      "Wamagana",
+      "Aguthi-Gaaki"
+    ],
+    "Kieni": [
+      "Mweiga",
+      "Naromoru Kiamathaga",
+      "Mwiyogo/Endarasha",
+      "Mugunda",
+      "Gatarakwa",
+      "Thegu River",
+      "Gakawa",
+      "Kabaru"
+    ],
+    "Mathira": [
+      "Karatina Town",
+      "Iriaini",
+      "Kirimukuyu",
+      "Magutu",
+      "Konyu",
+      "Ruguru"
+    ],
+    "Othaya": [
+      "Mahiga",
+      "Iria-ini",
+      "Chinga",
+      "Karima"
+    ],
+    "Mukurweini": [
+      "Gikondi",
+      "Rugi",
+      "Mukurwe-ini West",
+      "Mukurwe-ini Central"
+    ],
+    "Nyeri Town": [
+      "Ruring’u",
+      "Kiganjo/Mathari",
+      "Gatitu/Muruguru",
+      "Rware",
+      "Kamakwa/Mukaro"
+    ]
+  },
+  "Kirinyaga": {
+    "Mwea": [
+      "Mutithi",
+      "Kangai",
+      "Thiba",
+      "Wamumu",
+      "Nyangati",
+      "Murinduko",
+      "Gathigiriri",
+      "Tebere"
+    ],
+    "Gichugu": [
+      "Kabare",
+      "Ngariama",
+      "Njukiini",
+      "Karumandi"
+    ],
+    "Ndia": [
+      "Mukure",
+      "Kiine",
+      "Kariti"
+    ],
+    "Kirinyaga Central": [
+      "Mutira",
+      "Kagumo",
+      "Kerugoya",
+      "Inoi"
+    ]
+  },
+  "Murang'a": {
+    "Kangema": [
+      "Rwathia",
+      "Kanyenyaini",
+      "Muguru"
+    ],
+    "Mathioya": [
+      "Kiru",
+      "Kamacharia",
+      "Gitugi"
+    ],
+    "Kiharu": [
+      "Wangu",
+      "Mugoiri",
+      "Mbiri",
+      "Township",
+      "Murarandia",
+      "Kimathi"
+    ],
+    "Kigumo": [
+      "Kigumo",
+      "Kangari",
+      "Kinyona",
+      "Muthithi"
+    ],
+    "Maragwa": [
+      "Kimorori/Wempa",
+      "Makuyu",
+      "Kambiti",
+      "Kamahuha",
+      "Ichagaki",
+      "Nginda"
+    ],
+    "Kandara": [
+      "Gaichanjiru",
+      "Ithiru",
+      "Ruchu",
+      "Kagundu-ini",
+      "Muruka",
+      "Ng’araria"
+    ],
+    "Gatanga": [
+      "Ithanga",
+      "Kakuzi/Mitubiri",
+      "Mugumo-ini",
+      "Kariara",
+      "Gatanga"
+    ]
+  },
+  "Kiambu": {
+    "Gatundu South": [
+      "Kiamwangi",
+      "Kiganjo",
+      "Ngenda",
+      "Kahuguini"
+    ],
+    "Gatundu North": [
+      "Gituamba",
+      "Chania",
+      "Mang’u",
+      "Kiganjo"
+    ],
+    "Juja": [
+      "Murera",
+      "Theta",
+      "Juja",
+      "Kalimoni",
+      "Witeithie"
+    ],
+    "Thika Town": [
+      "Township",
+      "Kamenu",
+      "Hospital",
+      "Gatuanyaga",
+      "Ngoliba"
+    ],
+    "Ruiru": [
+      "Biashara",
+      "Gitothua",
+      "Gatongora",
+      "Kahawa Sukari",
+      "Kahawa Wendani",
+      "Mwiki",
+      "Mwihoko"
+    ],
+    "Githunguri": [
+      "Githunguri",
+      "Githiga",
+      "Ikinu",
+      "Komothai",
+      "Ting’ang’a"
+    ],
+    "Kiambu": [
+      "Kiambu",
+      "Ndenderu",
+      "Riabai",
+      "Township"
+    ],
+    "Kiambaa": [
+      "Cianda",
+      "Karuri",
+      "Ndenderu",
+      "Muchatha",
+      "Kihara"
+    ],
+    "Kabete": [
+      "Uthiru",
+      "Muthiga",
+      "Nyathuna",
+      "Kabete",
+      "Gitaru"
+    ],
+    "Kikuyu": [
+      "Karai",
+      "Kinoo",
+      "Kikuyu",
+      "Sigona",
+      "Nachu"
+    ],
+    "Limuru": [
+      "Bibirioni",
+      "Limuru Central",
+      "Ndeiya",
+      "Ngecha Tigoni"
+    ],
+    "Lari": [
+      "Lari/Kirenga",
+      "Kijabe",
+      "Nyanduma",
+      "Kamburu"
+    ]
+  },
+  "Turkana": {
+    "Turkana North": [
+      "Lapur",
+      "Lake Zone",
+      "Kaeris",
+      "Kaaleng/Kaikor",
+      "Kibish",
+      "Nakalale"
+    ],
+    "Turkana West": [
+      "Kakuma",
+      "Lopur",
+      "Letea",
+      "Songot",
+      "Kalobeyei",
+      "Lokichoggio"
+    ],
+    "Turkana Central": [
+      "Kerio Delta",
+      "Kang’atotha",
+      "Kalokol",
+      "Lodwar Township",
+      "Kanamkemer"
+    ],
+    "Loima": [
+      "Kotaruk/Lobei",
+      "Turkwel",
+      "Loima",
+      "Lokiriama/Lorengippi"
+    ],
+    "Turkana South": [
+      "Kaputir",
+      "Katilu",
+      "Lobokat",
+      "Kalapata",
+      "Lokichar"
+    ],
+    "Turkana East": [
+      "Katilia",
+      "Lokori/Kochodin",
+      "Kapedo/Napeitom"
+    ]
+  },
+  "West Pokot": {
+    "Kapenguria": [
+      "Mnagei",
+      "Siyoi",
+      "Riwo",
+      "Kapenguria",
+      "Endugh"
+    ],
+    "Sigor": [
+      "Sekerr",
+      "Masool",
+      "Lomut",
+      "Weiwei"
+    ],
+    "Kacheliba": [
+      "Suam",
+      "Kodich",
+      "Kasei",
+      "Kiwawa",
+      "Alale"
+    ],
+    "Pokot South": [
+      "Chepareria",
+      "Batei",
+      "Lelan",
+      "Tapach"
+    ]
+  },
+  "Samburu": {
+    "Samburu West": [
+      "Lodokejek",
+      "Maralal",
+      "Loosuk",
+      "Poro"
+    ],
+    "Samburu North": [
+      "El-Barta",
+      "Nachola",
+      "Ndoto",
+      "Nyiro"
+    ],
+    "Samburu East": [
+      "Waso",
+      "Wamba West",
+      "Wamba East"
+    ]
+  },
+  "Trans Nzoia": {
+    "Kwanza": [
+      "Kapomboi",
+      "Kwanza",
+      "Keiyo",
+      "Bidii"
+    ],
+    "Endebess": [
+      "Chepchoina",
+      "Endebess",
+      "Matumbei"
+    ],
+    "Saboti": [
+      "Kinyoro",
+      "Matisi",
+      "Tuwan",
+      "Machewa",
+      "Matisi"
+    ],
+    "Kiminini": [
+      "Kiminini",
+      "Waitaluk",
+      "Sirende",
+      "Sikhendu",
+      "Nabiswa"
+    ],
+    "Cherangany": [
+      "Sinyereri",
+      "Makutano",
+      "Kaplamai",
+      "Motosiet",
+      "Cherangany/Suwerwa",
+      "Chepsiro/Kiptoror"
+    ]
+  },
+  "Uasin Gishu": {
+    "Soy": [
+      "Moi’s Bridge",
+      "Kapkures",
+      "Ziwa",
+      "Segero/Barsombe",
+      "Kipsomba",
+      "Soy"
+    ],
+    "Turbo": [
+      "Ngenyilel",
+      "Tapsagoi",
+      "Kapsaos",
+      "Kamagut",
+      "Kiplombe",
+      "Huruma"
+    ],
+    "Moiben": [
+      "Tembelio",
+      "Sergoit",
+      "Karuna/Meibeki",
+      "Moiben",
+      "Kimumu"
+    ],
+    "Ainabkoi": [
+      "Ainabkoi/Olare",
+      "Kaptagat",
+      "Kapsoya"
+    ],
+    "Kapseret": [
+      "Megun",
+      "Ngeria",
+      "Simat/Kapseret",
+      "Langas",
+      "Kipkenyo"
+    ],
+    "Kesses": [
+      "Racecourse",
+      "Cheptiret/Kipchamo",
+      "Tulwet/Chuiyat",
+      "Tarakwa"
+    ]
+  },
+  "Elgeyo Marakwet": {
+    "Marakwet East": [
+      "Embobut/Embolot",
+      "Endo",
+      "Sambirir",
+      "Kapyego"
+    ],
+    "Marakwet West": [
+      "Lelan",
+      "Sengwer",
+      "Cherang’any/Chebororwa",
+      "Moiben/Kuserwo",
+      "Kapcherop"
+    ],
+    "Keiyo North": [
+      "Emsoo",
+      "Kamariny",
+      "Kapchemutwa",
+      "Tambach"
+    ],
+    "Keiyo South": [
+      "Metkei",
+      "Kabiemit",
+      "Soy North",
+      "Soy South",
+      "Chepkorio"
+    ]
+  },
+  "Nandi": {
+    "Tinderet": [
+      "Songhor/Soba",
+      "Tinderet",
+      "Kimwani",
+      "Chemase/Chemelil"
+    ],
+    "Aldai": [
+      "Terik",
+      "Kabwareng",
+      "Kobujoi",
+      "Kaptumo/Kaboi",
+      "Kemeloi/Maraba",
+      "Koyo-Ndurio"
+    ],
+    "Nandi Hills": [
+      "Nandi Hills",
+      "Chepkunyuk",
+      "Ol’Lessos",
+      "Kapchorwa"
+    ],
+    "Chesumei": [
+      "Kaptel/Kamoiywo",
+      "Lelmokwo/Ngechek",
+      "Kosirai",
+      "Chemundu/Kapng’etuny",
+      "Chesumei"
+    ],
+    "Emgwen": [
+      "Kapkangani",
+      "Kapsabet",
+      "Chepkumia",
+      "Kilibwoni"
+    ],
+    "Mosop": [
+      "Kurgung/Surungai",
+      "Sangalo/Kebulonik",
+      "Kabiyet",
+      "Ndalat",
+      "Lelmokwo/Ngechek"
+    ]
+  },
+  "Baringo": {
+    "Tiaty": [
+      "Tirioko",
+      "Kolowa",
+      "Ribkwo",
+      "Silale",
+      "Loyamorok"
+    ],
+    "Baringo North": [
+      "Saimo/Kipsaraman",
+      "Bartabwa",
+      "Kabartonjo",
+      "Saimo/Soi",
+      "Barwessa"
+    ],
+    "Baringo Central": [
+      "Kabarnet",
+      "Sacho",
+      "Tenges",
+      "Ewalel/Chapchap",
+      "Kapropita"
+    ],
+    "Baringo South": [
+      "Marigat",
+      "Mochongoi",
+      "Ilchamus",
+      "Eldume"
+    ],
+    "Mogotio": [
+      "Mogotio",
+      "Emining",
+      "Kisanana"
+    ],
+    "Eldama Ravine": [
+      "Lembus",
+      "Lembus Kwen",
+      "Ravine",
+      "Mumberes/Maji Mazuri"
+    ]
+  },
+  "Laikipia": {
+    "Laikipia West": [
+      "Ol-Moran",
+      "Rumuruti Township",
+      "Marmanet",
+      "Igwamiti",
+      "Salama"
+    ],
+    "Laikipia East": [
+      "Ngobit",
+      "Tigithi",
+      "Thingithu",
+      "Nanyuki",
+      "Umande"
+    ],
+    "Laikipia North": [
+      "Sosian",
+      "Segera",
+      "Mugogodo West",
+      "Mugogodo East"
+    ]
+  },
+  "Nakuru": {
+    "Molo": [
+      "Mariashoni",
+      "Elburgon",
+      "Turi",
+      "Molo"
+    ],
+    "Njoro": [
+      "Lare",
+      "Mau Narok",
+      "Mauche",
+      "Kihingo",
+      "Njoro"
+    ],
+    "Naivasha": [
+      "Biashara",
+      "Hells Gate",
+      "Lakeview",
+      "Mai Mahiu",
+      "Maiella",
+      "Olkaria",
+      "Naivasha East"
+    ],
+    "Gilgil": [
+      "Gilgil",
+      "Elementaita",
+      "Mbaruk/Eburu",
+      "Murindati"
+    ],
+    "Kuresoi South": [
+      "Amalo",
+      "Tinet",
+      "Kiptagich",
+      "Keringet"
+    ],
+    "Kuresoi North": [
+      "Kamara",
+      "Sirikwa",
+      "Kiptororo",
+      "Nyota"
+    ],
+    "Subukia": [
+      "Subukia",
+      "Waseges",
+      "Kabazi"
+    ],
+    "Rongai": [
+      "Soin",
+      "Solai",
+      "Visoi",
+      "Menengai West",
+      "Mosop"
+    ],
+    "Bahati": [
+      "Dundori",
+      "Kiamaina",
+      "Lanet/Umoja",
+      "Bahati"
+    ],
+    "Nakuru Town West": [
+      "Kaptembwa",
+      "Kapkures",
+      "Barut",
+      "London",
+      "Rhoda"
+    ],
+    "Nakuru Town East": [
+      "Biashara",
+      "Flamingo",
+      "Kivumbini",
+      "Menengai",
+      "Nakuru East"
+    ]
+  },
+  "Narok": {
+    "Kilgoris": [
+      "Kilgoris Central",
+      "Keyian",
+      "Angata Barikoi",
+      "Shankoe",
+      "Kimintet",
+      "Lolgorian"
+    ],
+    "Emurua Dikirr": [
+      "Ilmotiok",
+      "Ololmasani",
+      "Mogondo",
+      "Kapsasian"
+    ],
+    "Narok North": [
+      "Olpusimoru",
+      "Olokurto",
+      "Narok Town",
+      "Nkareta",
+      "Melili",
+      "Olorropil"
+    ],
+    "Narok East": [
+      "Mosiro",
+      "Ilmurkan",
+      "Keekonyokie",
+      "Suswa"
+    ],
+    "Narok South": [
+      "Melelo",
+      "Loita",
+      "Sogoo",
+      "Sagamian",
+      "Ololulung’a",
+      "Majimoto/Naroosura"
+    ],
+    "Narok West": [
+      "Ilmotiok",
+      "Mara",
+      "Siana",
+      "Naikarra"
+    ]
+  },
+  "Kajiado": {
+    "Kajiado North": [
+      "Olkeri",
+      "Ongata Rongai",
+      "Nkaimurunya",
+      "Oloolua",
+      "Ngong"
+    ],
+    "Kajiado Central": [
+      "Purko",
+      "Ildamat",
+      "Dalalekutuk",
+      "Matapato North",
+      "Matapato South"
+    ],
+    "Kajiado East": [
+      "Kaputiei North",
+      "Kitengela",
+      "Oloosirkon/Sholinke",
+      "Kenyawa-Poka",
+      "Imaroro"
+    ],
+    "Kajiado West": [
+      "Keekonyokie",
+      "Iloodokilani",
+      "Magadi",
+      "Ewuaso Oonkidong’i",
+      "Mosiro"
+    ],
+    "Kajiado South": [
+      "Entonet/Lenkisim",
+      "Mbirikani/Eselenkei",
+      "Kuku",
+      "Rombo"
+    ]
+  },
+  "Kericho": {
+    "Ainamoi": [
+      "Ainamoi",
+      "Kapsoit",
+      "Kipchebor",
+      "Kapsaos",
+      "Kapsuser"
+    ],
+    "Belgut": [
+      "Kabianga",
+      "Waldai",
+      "Chaik",
+      "Kapsuser",
+      "Sigowet"
+    ],
+    "Bureti": [
+      "Kisiara",
+      "Tebesonik",
+      "Litein",
+      "Cheboin",
+      "Chemosot"
+    ],
+    "Kipkelion East": [
+      "Tendeno/Sorget",
+      "Londiani",
+      "Kedowa/Kimugul",
+      "Chepseon"
+    ],
+    "Kipkelion West": [
+      "Kunyak",
+      "Kamasian",
+      "Kipkelion",
+      "Chilchila"
+    ],
+    "Sigowet/Soin": [
+      "Soin",
+      "Sigowet",
+      "Kaplelartet",
+      "Soliat"
+    ]
+  },
+  "Bomet": {
+    "Sotik": [
+      "Ndanai/Abosi",
+      "Chemagel",
+      "Kipsonoi",
+      "Kapletundo",
+      "Rongena/Manaret"
+    ],
+    "Chepalungu": [
+      "Kong'asis",
+      "Sigor",
+      "Chebunyo",
+      "Siongiroi"
+    ],
+    "Bomet East": [
+      "Merigi",
+      "Kembu",
+      "Longisa",
+      "Kipreres",
+      "Chemaner"
+    ],
+    "Bomet Central": [
+      "Silibwet Township",
+      "Ndarawetta",
+      "Singorwet",
+      "Chesoen",
+      "Mutarakwa"
+    ],
+    "Konoin": [
+      "Mogogosiek",
+      "Boito",
+      "Kimulot",
+      "Cheptalal",
+      "Embomos"
+    ]
+  },
+  "Kakamega": {
+    "Lugari": [
+      "Lugari",
+      "Lumakanda",
+      "Chekalini",
+      "Chevaywa",
+      "Lwandeti"
+    ],
+    "Likuyani": [
+      "Likuyani",
+      "Sinoko",
+      "Kongoni",
+      "Sango",
+      "Nzoia"
+    ],
+    "Malava": [
+      "West Kabras",
+      "East Kabras",
+      "Butali/Chegulo",
+      "Manda Shivanga",
+      "Shirugu/Mugai",
+      "South Kabras"
+    ],
+    "Lurambi": [
+      "Bukhungu",
+      "Mahiakalo",
+      "Shirere",
+      "Butsotso East",
+      "Butsotso South",
+      "Butsotso Central"
+    ],
+    "Navakholo": [
+      "Bunyala West",
+      "Bunyala East",
+      "Bunyala Central",
+      "Ingotse-Matiha",
+      "Eshinoyi/Eshikomere"
+    ],
+    "Mumias West": [
+      "Mumias Central",
+      "Mumias North",
+      "Etenje",
+      "Musanda"
+    ],
+    "Mumias East": [
+      "Lusheya/Lubinu",
+      "East Wanga",
+      "Malaha/Isongo/Makunga"
+    ],
+    "Matungu": [
+      "Koyonzo",
+      "Kholera",
+      "Khalaba",
+      "Mayoni"
+    ],
+    "Butere": [
+      "Marama West",
+      "Marama Central",
+      "Marama South",
+      "Marama North"
+    ],
+    "Khwisero": [
+      "Kisa North",
+      "Kisa East",
+      "Kisa West",
+      "Kisa Central"
+    ],
+    "Shinyalu": [
+      "Isukha North",
+      "Isukha Central",
+      "Isukha South",
+      "Murhanda",
+      "Isukha West",
+      "Isukha East"
+    ],
+    "Ikolomani": [
+      "Idakho South",
+      "Idakho East",
+      "Idakho North",
+      "Idakho Central"
+    ]
+  },
+  "Vihiga": {
+    "Vihiga": [
+      "Lugaga-Wamuluma",
+      "South Maragoli",
+      "Central Maragoli",
+      "Mungoma"
+    ],
+    "Sabatia": [
+      "Lyaduywa/Izava",
+      "Wodanga",
+      "Busali",
+      "North Maragoli",
+      "Chavakali"
+    ],
+    "Hamisi": [
+      "Shiru",
+      "Gisambai",
+      "Shamakhokho",
+      "Banja",
+      "Muhudu",
+      "Tambua",
+      "Jepkoyai"
+    ],
+    "Luanda": [
+      "Luanda Township",
+      "Wemilabi",
+      "Mwibona",
+      "Emabungo",
+      "Ekwanda"
+    ],
+    "Emuhaya": [
+      "North East Bunyore",
+      "West Bunyore"
+    ]
+  },
+  "Bungoma": {
+    "Mount Elgon": [
+      "Cheptais",
+      "Chesikaki",
+      "Chepyuk",
+      "Kaptama",
+      "Kapsokwony"
+    ],
+    "Sirisia": [
+      "Namwela",
+      "Malakisi/South Kulisiru",
+      "Lwandanyi"
+    ],
+    "Kabuchai": [
+      "Kabuchai/Chwele",
+      "West Nalondo",
+      "Bwake/Luuya",
+      "Mukuyuni"
+    ],
+    "Bumula": [
+      "Bumula",
+      "Khasoko",
+      "Kabula",
+      "South Bukusu",
+      "Siboti",
+      "West Bukusu"
+    ],
+    "Kanduyi": [
+      "Bukembe West",
+      "Bukembe East",
+      "Township",
+      "Khalaba",
+      "Musikoma",
+      "East Sang’alo",
+      "Marakaru/Tuuti",
+      "Mateka"
+    ],
+    "Webuye East": [
+      "Mihuu",
+      "Maraka",
+      "Ndivisi"
+    ],
+    "Webuye West": [
+      "Misikhu",
+      "Bokoli",
+      "Sitikho",
+      "Matulo"
+    ],
+    "Kimilili": [
+      "Kibingei",
+      "Kimilili",
+      "Maeni",
+      "Kamukuywa"
+    ],
+    "Tongaren": [
+      "Naitiri/Kabuyefwe",
+      "Milima",
+      "Ndalu/Tabani",
+      "Tongaren",
+      "Soysambu/Mitua"
+    ]
+  },
+  "Busia": {
+    "Teso North": [
+      "Ang'urai North",
+      "Ang'urai South",
+      "Ang'urai East",
+      "Malaba Central",
+      "Malaba North"
+    ],
+    "Teso South": [
+      "Angorom",
+      "Chakol South",
+      "Chakol North",
+      "Amukura West",
+      "Amukura East",
+      "Amukura Central"
+    ],
+    "Nambale": [
+      "Nambale Township",
+      "Bukhayo North/Waltsi",
+      "Bukhayo East",
+      "Bukhayo Central"
+    ],
+    "Matayos": [
+      "Mayenje",
+      "Matayos South",
+      "Busibwabo",
+      "Burumba",
+      "Matayos North"
+    ],
+    "Butula": [
+      "Marachi East",
+      "Kingandole",
+      "Marachi Central",
+      "Marachi West",
+      "Marachi North",
+      "Elugulu"
+    ],
+    "Funyula": [
+      "Namboboto-Nambuku",
+      "Ageng’a Nanguba",
+      "Bwiri",
+      "Namboboto"
+    ],
+    "Budalangi": [
+      "Bunyala Central",
+      "Bunyala North",
+      "Bunyala South",
+      "Bunyala West"
+    ]
+  },
+  "Siaya": {
+    "Ugenya": [
+      "Ukwala",
+      "North Ugenya",
+      "Ugunja",
+      "West Ugenya"
+    ],
+    "Ugunja": [
+      "Sidindi",
+      "Sigomere",
+      "Ugunja"
+    ],
+    "Alego Usonga": [
+      "North Alego",
+      "South East Alego",
+      "Central Alego",
+      "Usonga",
+      "West Alego"
+    ],
+    "Gem": [
+      "East Gem",
+      "North Gem",
+      "Central Gem",
+      "Yala Township",
+      "South Gem",
+      "West Gem"
+    ],
+    "Bondo": [
+      "West Yimbo",
+      "Central Sakwa",
+      "South Sakwa",
+      "Yimbo East",
+      "West Sakwa"
+    ],
+    "Rarieda": [
+      "East Asembo",
+      "West Asembo",
+      "North Uyoma",
+      "South Uyoma",
+      "West Uyoma"
+    ]
+  },
+  "Kisumu": {
+    "Kisumu East": [
+      "Kajulu",
+      "Kolwa East",
+      "Manyatta B",
+      "Nyalenda B",
+      "Kolwa Central"
+    ],
+    "Kisumu West": [
+      "West Kisumu",
+      "Central Kisumu",
+      "Kisumu North",
+      "North West Kisumu"
+    ],
+    "Kisumu Central": [
+      "Railways",
+      "Market Milimani",
+      "Migosi",
+      "Shaurimoyo Kaloleni",
+      "Nyalenda A"
+    ],
+    "Seme": [
+      "West Seme",
+      "Central Seme",
+      "East Seme",
+      "North Seme"
+    ],
+    "Nyando": [
+      "East Kano/Wawidhi",
+      "Ahero",
+      "Kabonyo/Kanyagwal",
+      "Kobura",
+      "Awasi/Onjiko"
+    ],
+    "Muhoroni": [
+      "Muhoroni/Koru",
+      "Chemelil",
+      "Ombeyi",
+      "Owaga",
+      "Miwani"
+    ],
+    "Nyakach": [
+      "West Nyakach",
+      "South East Nyakach",
+      "North Nyakach",
+      "Central Nyakach",
+      "South Nyakach"
+    ]
+  },
+  "Homa Bay": {
+    "Kasipul": [
+      "West Kasipul",
+      "South Kasipul",
+      "Central Kasipul",
+      "East Kamagak",
+      "West Kamagak"
+    ],
+    "Kabondo Kasipul": [
+      "Kokwanyo/Kakelo",
+      "Kojwach",
+      "Kabondo East",
+      "Kabondo West"
+    ],
+    "Karachuonyo": [
+      "Kanyaluo",
+      "Kendu Bay Town",
+      "Kibiri",
+      "Wangchieng’",
+      "Central Karachuonyo",
+      "North Karachuonyo",
+      "West Karachuonyo"
+    ],
+    "Rangwe": [
+      "West Gem",
+      "East Gem",
+      "Kagan",
+      "Kochia"
+    ],
+    "Homa Bay Town": [
+      "Homa Bay Central",
+      "Homa Bay East",
+      "Homa Bay West",
+      "Arujo"
+    ],
+    "Ndhiwa": [
+      "Kwabwai",
+      "Kanyamwa Kologi",
+      "Kanyamwa Kosewe",
+      "Kabuoch South/Pala",
+      "Kabuoch North",
+      "Kanyidoto",
+      "Kanyikela",
+      "Kabuoch South East"
+    ],
+    "Suba North": [
+      "Mfangano Island",
+      "Rusinga Island",
+      "Kasgunga",
+      "Gembe",
+      "Lambwe"
+    ],
+    "Suba South": [
+      "Gwassi South",
+      "Gwassi North",
+      "Kaksingri West",
+      "Ruma-Kaksingri"
+    ]
+  },
+  "Migori": {
+    "Rongo": [
+      "North Kamagambo",
+      "Central Kamagambo",
+      "East Kamagambo",
+      "South Kamagambo"
+    ],
+    "Awendo": [
+      "North Sakwa",
+      "South Sakwa",
+      "West Sakwa",
+      "Central Sakwa"
+    ],
+    "Suna East": [
+      "God Jope",
+      "Kakrao",
+      "Kanyasa",
+      "Kwa"
+    ],
+    "Suna West": [
+      "Wiga",
+      "Wasimbete",
+      "Ragana-Oruba",
+      "Wasweta II"
+    ],
+    "Uriri": [
+      "East Kanyamkago",
+      "Central Kanyamkago",
+      "West Kanyamkago",
+      "North Kanyamkago",
+      "South Kanyamkago"
+    ],
+    "Nyatike": [
+      "Kachien’g",
+      "Kanyasa",
+      "Muhuru",
+      "Got Kachola",
+      "Macalder/Kanyarwanda",
+      "Kaler",
+      "North Kadem",
+      "West Kadem"
+    ],
+    "Kuria West": [
+      "Bukira Central/Ikerege",
+      "Bukira East",
+      "Isibania",
+      "Masaba",
+      "Tagare",
+      "Nyamosense/Komosoko"
+    ],
+    "Kuria East": [
+      "Gokeharaka/Getambwega",
+      "Ntimaru West",
+      "Ntimaru East",
+      "Nyabasi East",
+      "Nyabasi West"
+    ]
+  },
+  "Kisii": {
+    "Bonchari": [
+      "Bogiakumu",
+      "Bomorenda",
+      "Riana",
+      "Bomariba"
+    ],
+    "South Mugirango": [
+      "Bogetenga",
+      "Borabu Masaba",
+      "Moticho",
+      "Tabaka",
+      "Boikang’a"
+    ],
+    "Bomachoge Borabu": [
+      "Boochi Borabu",
+      "Bokimonge",
+      "Magenche"
+    ],
+    "Bobasi": [
+      "Masige West",
+      "Masige East",
+      "Basi Central",
+      "Nyacheki",
+      "Bobasi Bogetaorio",
+      "Bobasi Chache"
+    ],
+    "Bomachoge Chache": [
+      "Majoge Basi",
+      "Boochi/Tendere",
+      "Bosoti/Sengera"
+    ],
+    "Nyaribari Masaba": [
+      "Ichuni",
+      "Nyamasibi",
+      "Masimba",
+      "Gesusu"
+    ],
+    "Nyaribari Chache": [
+      "Bobaracho",
+      "Kisii Central",
+      "Keumbu",
+      "Kiogoro"
+    ],
+    "Kitutu Chache North": [
+      "Marani",
+      "Kegogi",
+      "Kiabonyoru",
+      "Sensi"
+    ],
+    "Kitutu Chache South": [
+      "Bogusero",
+      "Bogeka",
+      "Nyakoe",
+      "Riana"
+    ]
+  },
+  "Nyamira": {
+    "Kitutu Masaba": [
+      "Gachuba",
+      "Kemera",
+      "Magombo",
+      "Manga",
+      "Rigoma",
+      "Gesima"
+    ],
+    "West Mugirango": [
+      "Nyamaiya",
+      "Bonyamatuta",
+      "Bosamaro",
+      "Township"
+    ],
+    "North Mugirango": [
+      "Itibo",
+      "Bomwagamo",
+      "Bokeira",
+      "Magwagwa"
+    ],
+    "Borabu": [
+      "Mekenene",
+      "Kiabonyoru",
+      "Esise",
+      "Nyansiongo"
+    ]
+  },
+  "Nairobi City": {
+    "Westlands": [
+      "Kitisuru",
+      "Parklands/Highridge",
+      "Kangemi",
+      "Mountain View",
+      "Karura"
+    ],
+    "Dagoretti North": [
+      "Kilimani",
+      "Kawangware",
+      "Gatina",
+      "Kabiro",
+      "Kileleshwa"
+    ],
+    "Dagoretti South": [
+      "Mutuini",
+      "Ngando",
+      "Riruta",
+      "Uthiru/Ruthimitu",
+      "Waithaka"
+    ],
+    "Lang’ata": [
+      "Nairobi West",
+      "South C",
+      "Nyayo Highrise",
+      "Mugumoini",
+      "Karen"
+    ],
+    "Kibra": [
+      "Laini Saba",
+      "Lindi",
+      "Makina",
+      "Woodley/Kenyatta Golf Course",
+      "Sarang’ombe"
+    ],
+    "Roysambu": [
+      "Roysambu",
+      "Zimmerman",
+      "Githurai",
+      "Kahawa West",
+      "Kahawa"
+    ],
+    "Kasarani": [
+      "Kasarani",
+      "Mwiki",
+      "Clay City",
+      "Njiru",
+      "Ruai"
+    ],
+    "Ruaraka": [
+      "Utalii",
+      "Baba Dogo",
+      "Lucky Summer",
+      "Korogocho",
+      "Mathare North"
+    ],
+    "Embakasi South": [
+      "Imara Daima",
+      "Kwa Njenga",
+      "Kwa Rueben",
+      "Pipeline",
+      "Kware"
+    ],
+    "Embakasi North": [
+      "Kariobangi North",
+      "Dandora Area I",
+      "Dandora Area II",
+      "Dandora Area III",
+      "Dandora Area IV"
+    ],
+    "Embakasi Central": [
+      "Kayole North",
+      "Kayole Central",
+      "Kayole South",
+      "Komarock",
+      "Matopeni/Spring Valley"
+    ],
+    "Embakasi East": [
+      "Upper Savannah",
+      "Lower Savannah",
+      "Embakasi",
+      "Utawala",
+      "Mihang’o"
+    ],
+    "Embakasi West": [
+      "Umoja I",
+      "Umoja II",
+      "Mowlem",
+      "Kariobangi South"
+    ],
+    "Makadara": [
+      "Maringo/Hamza",
+      "Viwandani",
+      "Harambee",
+      "Makongeni",
+      "Eastleigh South"
+    ],
+    "Kamukunji": [
+      "Airbase",
+      "Eastleigh North",
+      "Eastleigh South",
+      "Pangani",
+      "California",
+      "Pumwani"
+    ],
+    "Starehe": [
+      "Nairobi Central",
+      "Ngara",
+      "Pangani",
+      "Landimawe",
+      "South B"
+    ],
+    "Mathare": [
+      "Hospital",
+      "Mabatini",
+      "Huruma",
+      "Ngei",
+      "Mlango Kubwa",
+      "Kiamaiko"
+    ]
+  }
+}

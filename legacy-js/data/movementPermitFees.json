@@ -1,0 +1,237 @@
+{
+  "Mombasa": {
+    "Livestock":  50,
+    "Grain":      20,
+    "Other":      30
+  },
+  "Kwale": {
+    "Livestock":  45,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Kilifi": {
+    "Livestock":  48,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Tana River": {
+    "Livestock":  40,
+    "Grain":      16,
+    "Other":      26
+  },
+  "Lamu": {
+    "Livestock":  42,
+    "Grain":      17,
+    "Other":      27
+  },
+  "Taita Taveta": {
+    "Livestock":  46,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Garissa": {
+    "Livestock":  35,
+    "Grain":      14,
+    "Other":      24
+  },
+  "Wajir": {
+    "Livestock":  32,
+    "Grain":      13,
+    "Other":      23
+  },
+  "Mandera": {
+    "Livestock":  30,
+    "Grain":      12,
+    "Other":      22
+  },
+  "Marsabit": {
+    "Livestock":  38,
+    "Grain":      15,
+    "Other":      25
+  },
+  "Isiolo": {
+    "Livestock":  40,
+    "Grain":      16,
+    "Other":      26
+  },
+  "Meru": {
+    "Livestock":  50,
+    "Grain":      20,
+    "Other":      30
+  },
+  "Tharaka-Nithi": {
+    "Livestock":  48,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Embu": {
+    "Livestock":  49,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Kitui": {
+    "Livestock":  45,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Machakos": {
+    "Livestock":  52,
+    "Grain":      21,
+    "Other":      31
+  },
+  "Makueni": {
+    "Livestock":  50,
+    "Grain":      20,
+    "Other":      30
+  },
+  "Nyandarua": {
+    "Livestock":  44,
+    "Grain":      17,
+    "Other":      27
+  },
+  "Nyeri": {
+    "Livestock":  46,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Kirinyaga": {
+    "Livestock":  47,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Murang'a": {
+    "Livestock":  49,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Kiambu": {
+    "Livestock":  55,
+    "Grain":      22,
+    "Other":      32
+  },
+  "Turkana": {
+    "Livestock":  42,
+    "Grain":      17,
+    "Other":      27
+  },
+  "West Pokot": {
+    "Livestock":  44,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Samburu": {
+    "Livestock":  40,
+    "Grain":      16,
+    "Other":      26
+  },
+  "Trans Nzoia": {
+    "Livestock":  47,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Uasin Gishu": {
+    "Livestock":  49,
+    "Grain":      20,
+    "Other":      30
+  },
+  "Elgeyo Marakwet": {
+    "Livestock":  45,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Nandi": {
+    "Livestock":  47,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Baringo": {
+    "Livestock":  46,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Laikipia": {
+    "Livestock":  48,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Nakuru": {
+    "Livestock":  50,
+    "Grain":      20,
+    "Other":      30
+  },
+  "Narok": {
+    "Livestock":  45,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Kajiado": {
+    "Livestock":  47,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Kericho": {
+    "Livestock":  47,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Bomet": {
+    "Livestock":  46,
+    "Grain":      19,
+    "Other":      29
+  },
+  "Kakamega": {
+    "Livestock":  48,
+    "Grain":      20,
+    "Other":      30
+  },
+  "Vihiga": {
+    "Livestock":  45,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Bungoma": {
+    "Livestock":  44,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Busia": {
+    "Livestock":  43,
+    "Grain":      17,
+    "Other":      27
+  },
+  "Siaya": {
+    "Livestock":  42,
+    "Grain":      17,
+    "Other":      27
+  },
+  "Kisumu": {
+    "Livestock":  48,
+    "Grain":      20,
+    "Other":      30
+  },
+  "Homa Bay": {
+    "Livestock":  43,
+    "Grain":      17,
+    "Other":      27
+  },
+  "Migori": {
+    "Livestock":  44,
+    "Grain":      18,
+    "Other":      28
+  },
+  "Kisii": {
+    "Livestock":  42,
+    "Grain":      17,
+    "Other":      27
+  },
+  "Nyamira": {
+    "Livestock":  41,
+    "Grain":      16,
+    "Other":      26
+  },
+  "Nairobi City": {
+    "Livestock":  60,
+    "Grain":      25,
+    "Other":      35
+  }
+}

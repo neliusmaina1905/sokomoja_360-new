@@ -1,0 +1,10 @@
+{
+  "appId": "ke.co.sokomoja360.app",
+  "appName": "SokoMoja360",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://sokomoja360-app.vercel.app",
+    "cleartext": false
+  }
+}

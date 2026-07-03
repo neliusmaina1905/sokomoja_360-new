@@ -1,0 +1,44 @@
+// pages/api/admin/reports.js
+import { parse } from 'cookie'
+import jwt from 'jsonwebtoken'
+import dbConnect from '@/lib/db'
+import Report from '@/models/Report'
+
+export default async function handler(req, res) {
+  if (req.method !== 'GET') {
+    res.setHeader('Allow', ['GET'])
+    return res.status(405).json({ message: 'Method Not Allowed' })
+  }
+
+  // ─── AUTHENTICATION & AUTHORIZATION ─────────────────────
+  const { token } = parse(req.headers.cookie || '')
+  if (!token) return res.status(401).json({ message: 'Not authenticated' })
+
+  let decoded
+  try {
+    decoded = jwt.verify(token, process.env.JWT_SECRET)
+  } catch (err) {
+    return res.status(401).json({ message: 'Invalid or expired token' })
+  }
+
+  await dbConnect()
+  const admin = await User.findById(decoded.id || decoded.userId).lean()
+  if (!admin || admin.role !== 'admin') {
+    return res.status(403).json({ message: 'Forbidden: Admins only' })
+  }
+  // ─────────────────────────────────────────────────────────
+
+  // ─── FETCH REPORTS ───────────────────────────────────────
+  try {
+    const reports = await Report.find({})
+      .sort({ createdAt: -1 })
+      .populate({ path: 'reportedBy', select: 'fullName email' })
+      .populate({ path: 'listing', select: 'title category' })
+      .lean()
+
+    return res.status(200).json({ reports })
+  } catch (err) {
+    console.error('Error fetching reports:', err)
+    return res.status(500).json({ message: 'Server error' })
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "listing-maize-001",
+    "sellerId": "seller-baringo-1",
+    "title": "Fresh Baringo Maize",
+    "description": "Recently harvested dry maize available for bulk and retail buyers.",
+    "category": "maize",
+    "county": "Baringo",
+    "price": 3200,
+    "quantity": 45,
+    "status": "active",
+    "views": 128,
+    "media": [{"filename":"maize.jpg","mimeType":"image/jpeg","sizeBytes":204800,"path":"public/uploads/listings/maize.jpg"}]
+  },
+  {
+    "id": "listing-goats-002",
+    "sellerId": "seller-maringat-2",
+    "title": "Healthy Galla Goats",
+    "description": "Goats ready for inspection. Transport can be arranged after buyer confirmation.",
+    "category": "goats",
+    "county": "Baringo",
+    "price": 8500,
+    "quantity": 12,
+    "status": "pending",
+    "media": [{"filename":"goats.mp4","mimeType":"video/mp4","sizeBytes":10485760,"path":"public/uploads/listings/goats.mp4"}]
+  },
+  {
+    "id": "listing-beans-003",
+    "sellerId": "seller-nakuru-3",
+    "title": "Rosecoco Beans",
+    "description": "Sorted beans packed in 90kg bags.",
+    "category": "beans",
+    "county": "Nakuru",
+    "price": 7600,
+    "quantity": 30,
+    "status": "active"
+  }
+]

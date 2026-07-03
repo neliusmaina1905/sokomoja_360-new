@@ -1,0 +1,5 @@
+[
+  {"id":"seller-baringo-1","name":"Baringo Farmer Group","email":"sales@baringofarmer.example","role":"seller","county":"Baringo","shopName":"Baringo Harvest","facebook":"https://facebook.example/baringo"},
+  {"id":"seller-maringat-2","name":"Marigat Livestock","phone":"+254700000002","role":"seller","county":"Baringo","twitter":"@marigatgoats"},
+  {"id":"buyer-1","name":"Nakuru Buyer","email":"buyer@example.test","role":"buyer","savedListings":["listing-maize-001"]}
+]

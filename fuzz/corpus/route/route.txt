@@ -1,0 +1,3 @@
+/api/listings/seller-info
+/api/listings/123/reviews
+/api/admin/analytics-advanced

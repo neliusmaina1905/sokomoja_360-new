@@ -1,0 +1,8 @@
+legacy-js/** linguist-vendored
+legacy-js/** linguist-generated=false
+*.cpp linguist-language=C++
+*.hpp linguist-language=C++
+*.cc linguist-language=C++
+*.cxx linguist-language=C++
+*.h linguist-language=C++
+CMakeLists.txt linguist-detectable

@@ -1,0 +1,237 @@
+{
+  "Mombasa": {
+    "Residential": 10000,
+    "Agricultural":  5000,
+    "Commercial":    15000
+  },
+  "Kwale": {
+    "Residential":  9000,
+    "Agricultural":  4500,
+    "Commercial":   14000
+  },
+  "Kilifi": {
+    "Residential":  9500,
+    "Agricultural":  4750,
+    "Commercial":   14500
+  },
+  "Tana River": {
+    "Residential":  8000,
+    "Agricultural":  4000,
+    "Commercial":   12000
+  },
+  "Lamu": {
+    "Residential":  8500,
+    "Agricultural":  4250,
+    "Commercial":   12500
+  },
+  "Taita Taveta": {
+    "Residential":  9200,
+    "Agricultural":  4600,
+    "Commercial":   13800
+  },
+  "Garissa": {
+    "Residential":  7000,
+    "Agricultural":  3500,
+    "Commercial":   10500
+  },
+  "Wajir": {
+    "Residential":  6800,
+    "Agricultural":  3400,
+    "Commercial":   10200
+  },
+  "Mandera": {
+    "Residential":  6500,
+    "Agricultural":  3250,
+    "Commercial":    9750
+  },
+  "Marsabit": {
+    "Residential":  7200,
+    "Agricultural":  3600,
+    "Commercial":   10800
+  },
+  "Isiolo": {
+    "Residential":  8000,
+    "Agricultural":  4000,
+    "Commercial":   12000
+  },
+  "Meru": {
+    "Residential":  9800,
+    "Agricultural":  4900,
+    "Commercial":   14700
+  },
+  "Tharaka-Nithi": {
+    "Residential":  9400,
+    "Agricultural":  4700,
+    "Commercial":   14100
+  },
+  "Embu": {
+    "Residential":  9600,
+    "Agricultural":  4800,
+    "Commercial":   14400
+  },
+  "Kitui": {
+    "Residential":  9000,
+    "Agricultural":  4500,
+    "Commercial":   13500
+  },
+  "Machakos": {
+    "Residential": 10200,
+    "Agricultural":  5100,
+    "Commercial":   15300
+  },
+  "Makueni": {
+    "Residential":  9800,
+    "Agricultural":  4900,
+    "Commercial":   14700
+  },
+  "Nyandarua": {
+    "Residential":  8800,
+    "Agricultural":  4400,
+    "Commercial":   13200
+  },
+  "Nyeri": {
+    "Residential":  9200,
+    "Agricultural":  4600,
+    "Commercial":   13800
+  },
+  "Kirinyaga": {
+    "Residential":  9400,
+    "Agricultural":  4700,
+    "Commercial":   14100
+  },
+  "Murang'a": {
+    "Residential":  9600,
+    "Agricultural":  4800,
+    "Commercial":   14400
+  },
+  "Kiambu": {
+    "Residential": 11000,
+    "Agricultural":  5500,
+    "Commercial":   16500
+  },
+  "Turkana": {
+    "Residential":  7000,
+    "Agricultural":  3500,
+    "Commercial":   10500
+  },
+  "West Pokot": {
+    "Residential":  7200,
+    "Agricultural":  3600,
+    "Commercial":   10800
+  },
+  "Samburu": {
+    "Residential":  6800,
+    "Agricultural":  3400,
+    "Commercial":   10200
+  },
+  "Trans Nzoia": {
+    "Residential":  8600,
+    "Agricultural":  4300,
+    "Commercial":   12900
+  },
+  "Uasin Gishu": {
+    "Residential":  9000,
+    "Agricultural":  4500,
+    "Commercial":   13500
+  },
+  "Elgeyo Marakwet": {
+    "Residential":  8800,
+    "Agricultural":  4400,
+    "Commercial":   13200
+  },
+  "Nandi": {
+    "Residential":  9000,
+    "Agricultural":  4500,
+    "Commercial":   13500
+  },
+  "Baringo": {
+    "Residential":  8400,
+    "Agricultural":  4200,
+    "Commercial":   12600
+  },
+  "Laikipia": {
+    "Residential":  9200,
+    "Agricultural":  4600,
+    "Commercial":   13800
+  },
+  "Nakuru": {
+    "Residential":  9800,
+    "Agricultural":  4900,
+    "Commercial":   14700
+  },
+  "Narok": {
+    "Residential":  8800,
+    "Agricultural":  4400,
+    "Commercial":   13200
+  },
+  "Kajiado": {
+    "Residential":  9000,
+    "Agricultural":  4500,
+    "Commercial":   13500
+  },
+  "Kericho": {
+    "Residential":  9200,
+    "Agricultural":  4600,
+    "Commercial":   13800
+  },
+  "Bomet": {
+    "Residential":  9000,
+    "Agricultural":  4500,
+    "Commercial":   13500
+  },
+  "Kakamega": {
+    "Residential":  9500,
+    "Agricultural":  4750,
+    "Commercial":   14250
+  },
+  "Vihiga": {
+    "Residential":  8800,
+    "Agricultural":  4400,
+    "Commercial":   13200
+  },
+  "Bungoma": {
+    "Residential":  8700,
+    "Agricultural":  4350,
+    "Commercial":   13050
+  },
+  "Busia": {
+    "Residential":  8600,
+    "Agricultural":  4300,
+    "Commercial":   12900
+  },
+  "Siaya": {
+    "Residential":  8400,
+    "Agricultural":  4200,
+    "Commercial":   12600
+  },
+  "Kisumu": {
+    "Residential":  8900,
+    "Agricultural":  4450,
+    "Commercial":   13350
+  },
+  "Homa Bay": {
+    "Residential":  8600,
+    "Agricultural":  4300,
+    "Commercial":   12900
+  },
+  "Migori": {
+    "Residential":  8500,
+    "Agricultural":  4250,
+    "Commercial":   12750
+  },
+  "Kisii": {
+    "Residential":  8400,
+    "Agricultural":  4200,
+    "Commercial":   12600
+  },
+  "Nyamira": {
+    "Residential":  8300,
+    "Agricultural":  4150,
+    "Commercial":   12450
+  },
+  "Nairobi City": {
+    "Residential": 12000,
+    "Agricultural":  6000,
+    "Commercial":   18000
+  }
+}

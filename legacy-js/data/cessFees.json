@@ -1,0 +1,237 @@
+{
+  "Mombasa": {
+    "Agricultural Cess":    500,
+    "Environmental Cess":   300,
+    "Market Cess":          200
+  },
+  "Kwale": {
+    "Agricultural Cess":    450,
+    "Environmental Cess":   280,
+    "Market Cess":          180
+  },
+  "Kilifi": {
+    "Agricultural Cess":    480,
+    "Environmental Cess":   290,
+    "Market Cess":          190
+  },
+  "Tana River": {
+    "Agricultural Cess":    400,
+    "Environmental Cess":   250,
+    "Market Cess":          160
+  },
+  "Lamu": {
+    "Agricultural Cess":    420,
+    "Environmental Cess":   260,
+    "Market Cess":          170
+  },
+  "Taita Taveta": {
+    "Agricultural Cess":    460,
+    "Environmental Cess":   285,
+    "Market Cess":          185
+  },
+  "Garissa": {
+    "Agricultural Cess":    350,
+    "Environmental Cess":   200,
+    "Market Cess":          120
+  },
+  "Wajir": {
+    "Agricultural Cess":    330,
+    "Environmental Cess":   190,
+    "Market Cess":          110
+  },
+  "Mandera": {
+    "Agricultural Cess":    300,
+    "Environmental Cess":   180,
+    "Market Cess":          100
+  },
+  "Marsabit": {
+    "Agricultural Cess":    380,
+    "Environmental Cess":   240,
+    "Market Cess":          140
+  },
+  "Isiolo": {
+    "Agricultural Cess":    400,
+    "Environmental Cess":   250,
+    "Market Cess":          150
+  },
+  "Meru": {
+    "Agricultural Cess":    500,
+    "Environmental Cess":   300,
+    "Market Cess":          200
+  },
+  "Tharaka-Nithi": {
+    "Agricultural Cess":    480,
+    "Environmental Cess":   290,
+    "Market Cess":          190
+  },
+  "Embu": {
+    "Agricultural Cess":    490,
+    "Environmental Cess":   295,
+    "Market Cess":          195
+  },
+  "Kitui": {
+    "Agricultural Cess":    450,
+    "Environmental Cess":   285,
+    "Market Cess":          185
+  },
+  "Machakos": {
+    "Agricultural Cess":    520,
+    "Environmental Cess":   310,
+    "Market Cess":          210
+  },
+  "Makueni": {
+    "Agricultural Cess":    500,
+    "Environmental Cess":   300,
+    "Market Cess":          200
+  },
+  "Nyandarua": {
+    "Agricultural Cess":    440,
+    "Environmental Cess":   275,
+    "Market Cess":          175
+  },
+  "Nyeri": {
+    "Agricultural Cess":    460,
+    "Environmental Cess":   290,
+    "Market Cess":          190
+  },
+  "Kirinyaga": {
+    "Agricultural Cess":    470,
+    "Environmental Cess":   295,
+    "Market Cess":          195
+  },
+  "Murang'a": {
+    "Agricultural Cess":    490,
+    "Environmental Cess":   300,
+    "Market Cess":          200
+  },
+  "Kiambu": {
+    "Agricultural Cess":    550,
+    "Environmental Cess":   330,
+    "Market Cess":          220
+  },
+  "Turkana": {
+    "Agricultural Cess":    420,
+    "Environmental Cess":   260,
+    "Market Cess":          160
+  },
+  "West Pokot": {
+    "Agricultural Cess":    440,
+    "Environmental Cess":   275,
+    "Market Cess":          175
+  },
+  "Samburu": {
+    "Agricultural Cess":    400,
+    "Environmental Cess":   250,
+    "Market Cess":          150
+  },
+  "Trans Nzoia": {
+    "Agricultural Cess":    470,
+    "Environmental Cess":   295,
+    "Market Cess":          195
+  },
+  "Uasin Gishu": {
+    "Agricultural Cess":    490,
+    "Environmental Cess":   300,
+    "Market Cess":          200
+  },
+  "Elgeyo Marakwet": {
+    "Agricultural Cess":    450,
+    "Environmental Cess":   275,
+    "Market Cess":          175
+  },
+  "Nandi": {
+    "Agricultural Cess":    470,
+    "Environmental Cess":   290,
+    "Market Cess":          190
+  },
+  "Baringo": {
+    "Agricultural Cess":    460,
+    "Environmental Cess":   290,
+    "Market Cess":          190
+  },
+  "Laikipia": {
+    "Agricultural Cess":    480,
+    "Environmental Cess":   295,
+    "Market Cess":          195
+  },
+  "Nakuru": {
+    "Agricultural Cess":    500,
+    "Environmental Cess":   310,
+    "Market Cess":          210
+  },
+  "Narok": {
+    "Agricultural Cess":    450,
+    "Environmental Cess":   275,
+    "Market Cess":          175
+  },
+  "Kajiado": {
+    "Agricultural Cess":    470,
+    "Environmental Cess":   290,
+    "Market Cess":          190
+  },
+  "Kericho": {
+    "Agricultural Cess":    470,
+    "Environmental Cess":   290,
+    "Market Cess":          190
+  },
+  "Bomet": {
+    "Agricultural Cess":    460,
+    "Environmental Cess":   285,
+    "Market Cess":          185
+  },
+  "Kakamega": {
+    "Agricultural Cess":    480,
+    "Environmental Cess":   300,
+    "Market Cess":          200
+  },
+  "Vihiga": {
+    "Agricultural Cess":    450,
+    "Environmental Cess":   275,
+    "Market Cess":          175
+  },
+  "Bungoma": {
+    "Agricultural Cess":    440,
+    "Environmental Cess":   275,
+    "Market Cess":          175
+  },
+  "Busia": {
+    "Agricultural Cess":    430,
+    "Environmental Cess":   260,
+    "Market Cess":          160
+  },
+  "Siaya": {
+    "Agricultural Cess":    420,
+    "Environmental Cess":   255,
+    "Market Cess":          155
+  },
+  "Kisumu": {
+    "Agricultural Cess":    480,
+    "Environmental Cess":   300,
+    "Market Cess":          200
+  },
+  "Homa Bay": {
+    "Agricultural Cess":    430,
+    "Environmental Cess":   260,
+    "Market Cess":          160
+  },
+  "Migori": {
+    "Agricultural Cess":    440,
+    "Environmental Cess":   275,
+    "Market Cess":          175
+  },
+  "Kisii": {
+    "Agricultural Cess":    420,
+    "Environmental Cess":   255,
+    "Market Cess":          155
+  },
+  "Nyamira": {
+    "Agricultural Cess":    410,
+    "Environmental Cess":   250,
+    "Market Cess":          150
+  },
+  "Nairobi City": {
+    "Agricultural Cess":    600,
+    "Environmental Cess":   360,
+    "Market Cess":          240
+  }
+}

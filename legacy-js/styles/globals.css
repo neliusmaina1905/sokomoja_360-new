@@ -1,0 +1,40 @@
+/* 1) Global CSS variables for the Admin Panel */
+:root {
+  --admin-bg:         #001f3f;
+  --admin-panel-bg:   #0b1a2a;
+  --admin-panel-text: #ffffff;
+  --admin-accent:     #ffc107;
+  --admin-card-bg:    #072048;
+  --admin-card-text:  #ffffff;
+}
+
+/* Tailwind base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Tailwind v4 CSS-first Configuration */
+@theme {
+  --color-blue-700: #1D4ED8; /* Just in case it's not resolving */
+  --color-blue-800: #1E40AF;
+  --color-white: #ffffff;
+  --color-gray-900: #111827;
+  --color-gray-700: #374151;
+  --color-gray-100: #f3f4f6;
+}
+
+/* ✅ Optional: Custom Animation */
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 1s ease-out both;
+}
