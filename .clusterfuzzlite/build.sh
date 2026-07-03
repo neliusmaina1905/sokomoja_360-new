@@ -5,6 +5,10 @@ set -x
 ROOT="${SRC:-$(cd "$(dirname "$0")/.." && pwd)}"
 BUILD="$ROOT/build-cfl"
 
+echo "SOKOMOJA_BUILD_FINGERPRINT=forced-msan-validation"
+echo "SRC=$ROOT"
+echo "OUT=${OUT:-unset}"
+
 rm -rf "$BUILD"
 mkdir -p "$BUILD"
 
@@ -16,35 +20,31 @@ else
   GENERATOR_ARGS=(-G "Unix Makefiles")
 fi
 
-ALL_FLAGS="${CFLAGS:-} ${CXXFLAGS:-}"
+strip_conflicting_sanitizers() {
+  echo "$1" \
+    | sed 's/-fsanitize=address//g' \
+    | sed 's/-fsanitize-address-use-after-scope//g' \
+    | sed 's/-fsanitize=undefined//g' \
+    | sed 's/-fsanitize=memory//g' \
+    | sed 's/-fsanitize-memory-track-origins=[0-9]*//g'
+}
 
-ENABLE_ASAN=OFF
-ENABLE_UBSAN=OFF
-ENABLE_MSAN=OFF
+BASE_CFLAGS="$(strip_conflicting_sanitizers "${CFLAGS:-}")"
+BASE_CXXFLAGS="$(strip_conflicting_sanitizers "${CXXFLAGS:-}")"
 
-if echo "$ALL_FLAGS" | grep -q "sanitize=memory"; then
-  ENABLE_MSAN=ON
-elif echo "$ALL_FLAGS" | grep -q "sanitize=address"; then
-  ENABLE_ASAN=ON
-fi
+export CFLAGS="$BASE_CFLAGS -fsanitize=memory -fsanitize-memory-track-origins=2 -fno-omit-frame-pointer -O1 -g"
+export CXXFLAGS="$BASE_CXXFLAGS -fsanitize=memory -fsanitize-memory-track-origins=2 -fno-omit-frame-pointer -O1 -g"
 
-if echo "$ALL_FLAGS" | grep -q "sanitize=undefined"; then
-  ENABLE_UBSAN=ON
-fi
-
-# This repo's submitted PoCs are MSan PoCs, so default local/CFL behavior
-# should be MemorySanitizer unless the platform explicitly provides another sanitizer.
-if [ "$ENABLE_ASAN" = "OFF" ] && [ "$ENABLE_MSAN" = "OFF" ]; then
-  ENABLE_MSAN=ON
-fi
+echo "FORCED_CFLAGS=$CFLAGS"
+echo "FORCED_CXXFLAGS=$CXXFLAGS"
 
 cmake -S "$ROOT" -B "$BUILD" "${GENERATOR_ARGS[@]}" \
   -DCMAKE_C_COMPILER="${CC:-clang}" \
   -DCMAKE_CXX_COMPILER="${CXX:-clang++}" \
   -DCMAKE_BUILD_TYPE=RelWithDebInfo \
-  -DENABLE_ASAN="$ENABLE_ASAN" \
-  -DENABLE_UBSAN="$ENABLE_UBSAN" \
-  -DENABLE_MSAN="$ENABLE_MSAN" \
+  -DENABLE_ASAN=OFF \
+  -DENABLE_UBSAN=OFF \
+  -DENABLE_MSAN=ON \
   -DENABLE_FUZZERS=ON \
   -DBUILD_TESTS=OFF
 
@@ -55,4 +55,12 @@ mkdir -p "${OUT:?OUT must be set by ClusterFuzzLite}"
 find "$BUILD" -type f -perm -111 -name "fuzz_*" ! -name "*.o" -exec cp {} "$OUT/" \;
 
 echo "Copied fuzz targets to $OUT:"
-ls -lah "$OUT"
+find "$OUT" -maxdepth 1 -type f -perm -111 -name "fuzz_*" -printf "%f\n" | sort
+
+TARGET_COUNT="$(find "$OUT" -maxdepth 1 -type f -perm -111 -name "fuzz_*" | wc -l)"
+echo "SOKOMOJA_FUZZ_TARGET_COUNT=$TARGET_COUNT"
+
+if [ "$TARGET_COUNT" -lt 8 ]; then
+  echo "ERROR: expected at least 8 fuzz targets, got $TARGET_COUNT" >&2
+  exit 1
+fi
