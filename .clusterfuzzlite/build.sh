@@ -32,10 +32,10 @@ if echo "$ALL_FLAGS" | grep -q "sanitize=undefined"; then
   ENABLE_UBSAN=ON
 fi
 
-# Default local behavior if ClusterFuzzLite did not provide sanitizer flags.
+# This repo's submitted PoCs are MSan PoCs, so default local/CFL behavior
+# should be MemorySanitizer unless the platform explicitly provides another sanitizer.
 if [ "$ENABLE_ASAN" = "OFF" ] && [ "$ENABLE_MSAN" = "OFF" ]; then
-  ENABLE_ASAN=ON
-  ENABLE_UBSAN=ON
+  ENABLE_MSAN=ON
 fi
 
 cmake -S "$ROOT" -B "$BUILD" "${GENERATOR_ARGS[@]}" \

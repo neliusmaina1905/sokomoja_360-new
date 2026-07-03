@@ -1,6 +1,5 @@
 language: c++
 sanitizers:
-  - address
   - memory
 fuzzing_engines:
   - libfuzzer
