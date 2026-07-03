@@ -80,3 +80,11 @@ if(ENABLE_FUZZERS)
         endforeach()
     endif()
 endif()
+
+target_sources(sokomoja_core PRIVATE
+    src/settlement.cpp
+    src/fulfillment.cpp
+)
+
+
+
