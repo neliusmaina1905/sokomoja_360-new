@@ -16,12 +16,35 @@ else
   GENERATOR_ARGS=(-G "Unix Makefiles")
 fi
 
+ALL_FLAGS="${CFLAGS:-} ${CXXFLAGS:-}"
+
+ENABLE_ASAN=OFF
+ENABLE_UBSAN=OFF
+ENABLE_MSAN=OFF
+
+if echo "$ALL_FLAGS" | grep -q "sanitize=memory"; then
+  ENABLE_MSAN=ON
+elif echo "$ALL_FLAGS" | grep -q "sanitize=address"; then
+  ENABLE_ASAN=ON
+fi
+
+if echo "$ALL_FLAGS" | grep -q "sanitize=undefined"; then
+  ENABLE_UBSAN=ON
+fi
+
+# Default local behavior if ClusterFuzzLite did not provide sanitizer flags.
+if [ "$ENABLE_ASAN" = "OFF" ] && [ "$ENABLE_MSAN" = "OFF" ]; then
+  ENABLE_ASAN=ON
+  ENABLE_UBSAN=ON
+fi
+
 cmake -S "$ROOT" -B "$BUILD" "${GENERATOR_ARGS[@]}" \
   -DCMAKE_C_COMPILER="${CC:-clang}" \
   -DCMAKE_CXX_COMPILER="${CXX:-clang++}" \
   -DCMAKE_BUILD_TYPE=RelWithDebInfo \
-  -DENABLE_ASAN=ON \
-  -DENABLE_UBSAN=ON \
+  -DENABLE_ASAN="$ENABLE_ASAN" \
+  -DENABLE_UBSAN="$ENABLE_UBSAN" \
+  -DENABLE_MSAN="$ENABLE_MSAN" \
   -DENABLE_FUZZERS=ON \
   -DBUILD_TESTS=OFF
 

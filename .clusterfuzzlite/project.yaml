@@ -1,6 +1,16 @@
 language: c++
 sanitizers:
   - address
-  - undefined
+  - memory
 fuzzing_engines:
   - libfuzzer
+fuzz_targets:
+  - fuzz_composite_workflow
+  - fuzz_legacy_migration
+  - fuzz_listing_json
+  - fuzz_message_review
+  - fuzz_report_parser
+  - fuzz_route_dispatch
+  - fuzz_search_query
+  - fuzz_upload_metadata
+  - fuzz_verification_metadata
