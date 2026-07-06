@@ -1,14 +1,26 @@
 ﻿# PyTorch Internals Lab
 
-This extension adds a focused PyTorch-internals engineering layer to the Sokomoja repository.
+This extension turns the repository into a stronger ML-systems / PyTorch-internals portfolio project.
 
-It demonstrates:
+It contains:
 
-- custom `torch.autograd.Function`
-- manual forward/backward implementation
-- tensor shape and dtype validation
-- PyTorch C++/ATen-style tensor extension
-- gradient-check testing
-- profiling-oriented model execution
+## Core PyTorch internals work
 
-This folder is intended to provide direct evidence of hands-on PyTorch internals work alongside the existing systems-level project.
+- Custom `torch.autograd.Function` implementations
+- Manual forward/backward definitions
+- Saved tensor handling through `ctx.save_for_backward`
+- Gradient correctness tests using `torch.autograd.gradcheck`
+- Tensor dtype, shape, layout, and device validation
+
+## Systems-oriented PyTorch work
+
+- C++/ATen extension source code
+- Optional CUDA extension scaffold
+- PyTorch profiler examples
+- FX graph tracing and graph inspection
+- Distributed Data Parallel training scaffold
+- Benchmarks for eager, compiled, and custom-autograd execution
+
+## Purpose
+
+This is designed to show hands-on PyTorch internals engineering rather than only high-level model training.

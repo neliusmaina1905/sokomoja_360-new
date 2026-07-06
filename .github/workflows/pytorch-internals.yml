@@ -1,0 +1,31 @@
+﻿name: pytorch-internals-lab
+
+on:
+  push:
+    paths:
+      - "pytorch_internals_lab/**"
+      - ".github/workflows/pytorch-internals.yml"
+  pull_request:
+    paths:
+      - "pytorch_internals_lab/**"
+      - ".github/workflows/pytorch-internals.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r pytorch_internals_lab/requirements.txt
+
+      - name: Run tests
+        run: |
+          python -m pytest pytorch_internals_lab/tests -q
